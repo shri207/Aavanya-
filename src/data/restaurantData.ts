@@ -83,7 +83,7 @@ export const SIGNATURE_DISHES: Dish[] = [
   },
   {
     id: 'south-indian-meals',
-    name: 'Āvanyā Royal South Indian Thali',
+    name: 'Kanchi Cafe Royal South Indian Thali',
     nativeName: 'ராஜ விருந்து',
     description: 'An elaborate 14-item traditional feast served on a fresh banana leaf including Vatha Kuzhambu, Drumstick Sambar, Pepper Rasam, Poriyal, Curd & Payasam.',
     price: 380,
@@ -213,7 +213,7 @@ export const REVIEWS: Review[] = [
     location: 'Jubilee Hills, Hyderabad',
     rating: 5,
     date: '3 days ago',
-    comment: 'Āvanyā feels like stepping into a serene Chettinad courtyard. The Ghee Podi Dosa has the crispest texture I have ever tasted in Hyderabad, and the open kitchen gives complete peace of mind.',
+    comment: 'Kanchi Cafe - Kompally feels like stepping into a serene Chettinad courtyard. The Ghee Podi Dosa has the crispest texture I have ever tasted in Hyderabad, and the open kitchen gives complete peace of mind.',
     dishRecommended: 'Ghee Podi Dosa & Filter Coffee',
     verifiedGuest: true
   },

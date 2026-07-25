@@ -34,7 +34,7 @@ export const KitchenPhilosophy: React.FC = () => {
             <div className="relative z-10 rounded-md overflow-hidden shadow-2xl border-2 border-[#E8DFC8]">
               <img
                 src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&q=80&w=1000"
-                alt="Chef preparing fresh South Indian delicacies at Āvanyā open kitchen"
+                alt="Chef preparing fresh South Indian delicacies at Kanchi Cafe open kitchen"
                 className="w-full h-[520px] object-cover object-center"
                 referrerPolicy="no-referrer"
               />

@@ -26,7 +26,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenReservation }) => {
         {/* Eyebrow Pill */}
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#E8DFC8]/20 backdrop-blur-md border border-[#C89B3C]/40 text-[#E8DFC8] text-xs font-inter tracking-[0.2em] uppercase mb-8 shadow-sm">
           <Sparkles className="w-3.5 h-3.5 text-[#C89B3C]" />
-          <span>Heritage Architecture • Pure Vegetarian Dining</span>
+          <span>Kanchi Cafe - Kompally • కంచి కేఫ్ - కొంపల్లి</span>
         </div>
 
         {/* Main Headline in Cormorant Garamond */}

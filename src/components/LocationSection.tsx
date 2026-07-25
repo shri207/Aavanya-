@@ -48,7 +48,7 @@ export const LocationSection: React.FC<LocationSectionProps> = ({ onOpenReservat
   ];
 
   const handleCopyAddress = () => {
-    navigator.clipboard.writeText('Āvanyā South Indian Fine Dining, Survey No. 42, Main Highway Road, Kompally, Hyderabad 500014');
+    navigator.clipboard.writeText('Kanchi Cafe - Kompally (కంచి కేఫ్ - కొంపల్లి), Survey No. 42, Main Highway Road, Kompally, Hyderabad 500014');
     setCopiedAddress(true);
     setTimeout(() => setCopiedAddress(false), 3000);
   };
@@ -105,7 +105,7 @@ export const LocationSection: React.FC<LocationSectionProps> = ({ onOpenReservat
           <div className="lg:col-span-8 min-h-[380px] relative bg-[#222222]/10 overflow-hidden">
             {/* Custom Styled Map Frame */}
             <iframe
-              title="Āvanyā Kompally Hyderabad Google Map"
+              title="Kanchi Cafe Kompally Hyderabad Google Map"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3804.148118228514!2d78.4839814!3d17.5480838!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb8f3cf50dbdb1%3A0x6b7468bb71c26c11!2sKompally%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
               className="w-full h-full min-h-[400px] border-0 filter grayscale contrast-125 opacity-90 hover:opacity-100 transition-opacity"
               loading="lazy"
@@ -114,7 +114,7 @@ export const LocationSection: React.FC<LocationSectionProps> = ({ onOpenReservat
 
             <div className="absolute top-4 left-4 bg-[#222222]/90 backdrop-blur-md text-[#E8DFC8] border border-[#C89B3C]/40 px-4 py-2 rounded-sm text-xs font-inter flex items-center gap-2">
               <MapPin className="w-4 h-4 text-[#C89B3C]" />
-              <span>ĀVANYĀ • Kompally Highway Landmark</span>
+              <span>Kanchi Cafe - Kompally • కంచి కేఫ్ - కొంపల్లి</span>
             </div>
           </div>
 

@@ -44,14 +44,14 @@ export const ReservationModal: React.FC<ReservationModalProps> = ({ isOpen, onCl
         <div className="p-6 bg-[#222222] text-[#F9F7F2] flex items-center justify-between border-b border-[#C89B3C]/40">
           <div className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-full border border-[#C89B3C] bg-[#C89B3C]/20 flex items-center justify-center">
-              <span className="font-cormorant font-bold text-[#C89B3C]">Ā</span>
+              <span className="font-cormorant font-bold text-[#C89B3C]">K</span>
             </div>
             <div>
               <h3 className="font-cormorant text-2xl font-semibold tracking-wide">
                 Table Reservation
               </h3>
-              <p className="text-[10px] font-inter uppercase tracking-[0.2em] text-[#C89B3C]">
-                Āvanyā Courtyard Sanctuary • Kompally
+              <p className="text-[11px] font-medium text-[#C89B3C]">
+                Kanchi Cafe - Kompally • కంచి కేఫ్ - కొంపల్లి
               </p>
             </div>
           </div>

@@ -1,6 +1,6 @@
 {
-  "name": "Aavanya - South Indian Fine Dining",
-  "description": "A premium South Indian vegetarian dining experience blending heritage, contemporary temple architecture, and editorial minimalism.",
+  "name": "Kanchi Cafe - Kompally కంచి కేఫ్ - కొంపల్లి",
+  "description": "Authentic South Indian vegetarian dining experience at Kanchi Cafe - Kompally (కంచి కేఫ్ - కొంపల్లి) blending heritage recipes and temple-crafted culinary tradition.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

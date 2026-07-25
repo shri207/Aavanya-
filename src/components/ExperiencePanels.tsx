@@ -26,7 +26,7 @@ export const ExperiencePanels: React.FC = () => {
               Sanctuary Architecture & Hospitality
             </span>
             <h2 className="font-cormorant text-4xl sm:text-5xl md:text-6xl font-light tracking-tight text-[#F9F7F2]">
-              The Āvanyā Experience
+              The Kanchi Cafe Experience
             </h2>
           </div>
           <p className="text-sm font-manrope font-light text-[#E8DFC8]/80 max-w-md leading-relaxed">

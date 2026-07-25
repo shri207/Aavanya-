@@ -65,27 +65,27 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenReservation, activeSection
           <a
             href="#"
             className="flex items-center gap-3 group focus:outline-none"
-            aria-label="ĀVANYĀ Homepage"
+            aria-label="Kanchi Cafe - Kompally Homepage"
           >
             <div className={`w-10 h-10 rounded-full flex items-center justify-center border transition-all duration-300 ${
               isScrolled ? 'border-[#C89B3C] bg-[#E8DFC8]/30' : 'border-[#C89B3C] bg-[#222222]/40'
             }`}>
-              <span className="font-cormorant text-xl font-bold text-[#C89B3C]">Ā</span>
+              <span className="font-cormorant text-xl font-bold text-[#C89B3C]">K</span>
             </div>
             <div>
               <span
-                className={`font-cormorant text-2xl md:text-3xl font-semibold tracking-widest block leading-none transition-colors ${
+                className={`font-cormorant text-xl md:text-2xl font-semibold tracking-wider block leading-tight transition-colors ${
                   isScrolled ? 'text-[#222222]' : 'text-white'
                 }`}
               >
-                ĀVANYĀ
+                Kanchi Cafe
               </span>
               <span
-                className={`text-[9px] uppercase tracking-[0.25em] font-inter block mt-1 transition-colors ${
+                className={`text-[11px] font-medium block leading-tight transition-colors ${
                   isScrolled ? 'text-[#A55032]' : 'text-[#E8DFC8]'
                 }`}
               >
-                South Indian Fine Dining
+                కంచి కేఫ్ - కొంపల్లి
               </span>
             </div>
           </a>
@@ -159,9 +159,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenReservation, activeSection
           <div className="flex items-center justify-between border-b border-[#E8DFC8]/20 pb-6">
             <div className="flex items-center gap-3">
               <div className="w-9 h-9 rounded-full border border-[#C89B3C] bg-[#C89B3C]/20 flex items-center justify-center">
-                <span className="font-cormorant text-lg font-bold text-[#C89B3C]">Ā</span>
+                <span className="font-cormorant text-lg font-bold text-[#C89B3C]">K</span>
               </div>
-              <span className="font-cormorant text-2xl tracking-widest text-[#F9F7F2]">ĀVANYĀ</span>
+              <div>
+                <span className="font-cormorant text-xl tracking-wider text-[#F9F7F2] block">Kanchi Cafe - Kompally</span>
+                <span className="text-xs text-[#E8DFC8] block">కంచి కేఫ్ - కొంపల్లి</span>
+              </div>
             </div>
             <button
               onClick={() => setMobileMenuOpen(false)}

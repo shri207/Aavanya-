@@ -32,7 +32,7 @@ export const PhotoGallery: React.FC = () => {
             <span>Visual Journal</span>
           </div>
           <h2 className="font-cormorant text-4xl sm:text-5xl md:text-6xl font-normal text-[#222222] tracking-tight">
-            The Āvanyā Gallery
+            Kanchi Cafe - Kompally Gallery
           </h2>
           <div className="w-24 h-[1px] bg-[#C89B3C] mx-auto my-6" />
           <p className="text-base text-[#222222]/80 font-manrope font-light max-w-xl mx-auto leading-relaxed">

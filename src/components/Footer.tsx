@@ -32,12 +32,12 @@ export const Footer: React.FC = () => {
           <div className="lg:col-span-4 space-y-6">
             <div className="flex items-center gap-3">
               <div className="w-10 h-10 rounded-full border border-[#C89B3C] bg-[#C89B3C]/20 flex items-center justify-center">
-                <span className="font-cormorant text-2xl font-bold text-[#C89B3C]">Ā</span>
+                <span className="font-cormorant text-2xl font-bold text-[#C89B3C]">K</span>
               </div>
               <div>
-                <span className="font-cormorant text-3xl font-semibold tracking-widest block text-[#F9F7F2]">ĀVANYĀ</span>
-                <span className="text-[9px] uppercase tracking-[0.25em] font-inter text-[#A55032] block">
-                  South Indian Fine Dining
+                <span className="font-cormorant text-2xl font-semibold tracking-wider block text-[#F9F7F2]">Kanchi Cafe</span>
+                <span className="text-xs font-medium text-[#E8DFC8] block">
+                  కంచి కేఫ్ - కొంపల్లి
                 </span>
               </div>
             </div>
@@ -69,7 +69,7 @@ export const Footer: React.FC = () => {
               </form>
               {subscribed && (
                 <p className="text-[11px] font-inter text-[#70876A] mt-2 flex items-center gap-1">
-                  <CheckCircle2 className="w-3.5 h-3.5" /> Thank you for subscribing to Āvanyā Journal.
+                  <CheckCircle2 className="w-3.5 h-3.5" /> Thank you for subscribing to Kanchi Cafe Journal.
                 </p>
               )}
             </div>
@@ -157,7 +157,7 @@ export const Footer: React.FC = () => {
 
         {/* Bottom Copyright & Credits */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-inter text-[#E8DFC8]/60">
-          <p>© 2026 ĀVANYĀ South Indian Fine Dining. All rights reserved.</p>
+          <p>© 2026 Kanchi Cafe - Kompally (కంచి కేఫ్ - కొంపల్లి). All rights reserved.</p>
           <div className="flex items-center gap-6">
             <span className="hover:text-[#C89B3C]">Pure Vegetarian</span>
             <span>•</span>
