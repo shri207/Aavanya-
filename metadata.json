@@ -1,0 +1,6 @@
+{
+  "name": "Aavanya - South Indian Fine Dining",
+  "description": "A premium South Indian vegetarian dining experience blending heritage, contemporary temple architecture, and editorial minimalism.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
